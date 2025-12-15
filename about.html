@@ -1,0 +1,82 @@
+const About = () => {
+  return (
+    <div className="w-full">
+      {/* ===== HERO SECTION ===== */}
+      <section className="relative bg-gray-900 text-white">
+        <img
+          src="https://images.unsplash.com/photo-1615906655593-ad0386982a0f"
+          alt="About Hero"
+          className="w-full h-[300px] object-cover opacity-40"
+        />
+
+        <div className="absolute inset-0 flex flex-col items-center justify-center">
+          <h1 className="text-4xl font-bold">About Us</h1>
+          <p className="mt-2 text-gray-200">
+            Home <span className="text-orange-500"> / About Us</span>
+          </p>
+        </div>
+      </section>
+
+      {/* ===== CONTENT SECTION ===== */}
+      <section className="max-w-7xl mx-auto px-6 py-16 grid md:grid-cols-2 gap-12 items-center">
+        {/* LEFT IMAGE */}
+        <img
+          src="https://images.unsplash.com/photo-1601924638867-3ec62c259a07"
+          alt="Mechanic"
+          className="rounded-xl shadow-lg"
+        />
+
+        {/* RIGHT CONTENT */}
+        <div>
+          <h2 className="text-3xl font-bold mb-4">
+            Over 25 Years Of Experience & Reputation
+          </h2>
+
+          <div className="w-20 h-1 bg-orange-500 mb-6"></div>
+
+          <p className="text-gray-600 mb-4">
+            There are many variations of passages of Lorem Ipsum available, but
+            the majority have suffered alteration in some form, by injected
+            humour, or randomised words.
+          </p>
+
+          <p className="text-gray-600">
+            If you are going to use a passage of Lorem Ipsum, you need to be sure
+            there isn't anything embarrassing hidden in the middle of text.
+          </p>
+        </div>
+      </section>
+
+      {/* ===== STATS SECTION ===== */}
+      <section className="bg-gray-50 py-16">
+        <div className="max-w-7xl mx-auto grid md:grid-cols-4 gap-8 px-6 text-center">
+          {/* CARD 1 */}
+          <div className="bg-blue-100 p-10 rounded-full flex flex-col items-center">
+            <h2 className="text-3xl font-bold">300+</h2>
+            <p className="text-gray-600 mt-2">Expert Technicians</p>
+          </div>
+
+          {/* CARD 2 */}
+          <div className="bg-yellow-100 p-10 rounded-full flex flex-col items-center">
+            <h2 className="text-3xl font-bold">1,026</h2>
+            <p className="text-gray-600 mt-2">Satisfied Clients</p>
+          </div>
+
+          {/* CARD 3 */}
+          <div className="bg-purple-100 p-10 rounded-full flex flex-col items-center">
+            <h2 className="text-3xl font-bold">25+</h2>
+            <p className="text-gray-600 mt-2">Years Experience</p>
+          </div>
+
+          {/* CARD 4 */}
+          <div className="bg-red-100 p-10 rounded-full flex flex-col items-center">
+            <h2 className="text-3xl font-bold">3,215</h2>
+            <p className="text-gray-600 mt-2">Complete Projects</p>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+};
+
+export default About;
